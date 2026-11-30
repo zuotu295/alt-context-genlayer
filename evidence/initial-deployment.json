@@ -1,0 +1,26 @@
+{
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "sourceFile": "contracts/alt_context.py",
+  "sourceSha256": "a7dd10d9d562fbb6760543f49abd612e40284b52c09864d888424d7e96015bc0",
+  "owner": "0x2a2bbccf0f59f635885e9b99800ba89d5ef916e6",
+  "delegate": "0xee23ff273c55db638b53a77f3fb019fb05b92254",
+  "steps": {
+    "deployment": {
+      "method": "deploy",
+      "args": [
+        "0xee23Ff273c55db638b53A77F3fB019Fb05B92254"
+      ],
+      "sender": "0x2a2bbccf0f59f635885e9b99800ba89d5ef916e6",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x8d1801cd4abc4e9aa375bac00bc4636549e6b1bc02c54bea8988fa6c4de294e3",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "ERROR",
+      "error": "GenVM constructor storage assignment received a string where Address.as_bytes was required."
+    }
+  },
+  "faucet": {
+    "0x2a2bbccf0f59f635885e9b99800ba89d5ef916e6": "0xe819b80b47cea8012f9fdf39e3ccd09131db45355d37dd1a3eb568d97826bf32"
+  }
+}

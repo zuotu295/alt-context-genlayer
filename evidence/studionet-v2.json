@@ -1,0 +1,379 @@
+{
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "sourceFile": "contracts/alt_context.py",
+  "sourceSha256": "e5b7f22f39185648e36af072fc7106d40a9e5d7b5add8213f97d65ad3fddedf6",
+  "owner": "0xef804de1d396d7572b1443a59dfd9e1eeeebd484",
+  "delegate": "0xe614727336bf092e21bca7706e29327b9d7444ac",
+  "steps": {
+    "deployment": {
+      "method": "deploy",
+      "args": [
+        "0xe614727336bF092E21Bca7706e29327B9d7444Ac"
+      ],
+      "sender": "0xef804de1d396d7572b1443a59dfd9e1eeeebd484",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x7f9a5934db1b06db2022a78fd332e56583744bdaf4bb6a20b8ec09edc80ce6f0",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "address": "0xEdC74Fb2DB3e7f101A9ca3498816BEAbdDF9ec02",
+        "sourceVerified": true
+      },
+      "verified": true
+    },
+    "define": {
+      "method": "define",
+      "args": [
+        "application-link",
+        "functional",
+        "[\"The linked image opens the grant application form.\"]"
+      ],
+      "sender": "0xef804de1d396d7572b1443a59dfd9e1eeeebd484",
+      "feeDeposit": "100000000000010352",
+      "hash": "0xcd08255f7042681ca93cbc529d5e9928d35b73968ae48a0204c3e1fe63433a34",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "active": 0,
+        "facts": [
+          "The linked image opens the grant application form."
+        ],
+        "mode": "functional",
+        "revisions": []
+      },
+      "verified": true
+    },
+    "propose-1": {
+      "method": "propose",
+      "args": [
+        "application-link",
+        "Grant applications are open.",
+        "Open the grant application form"
+      ],
+      "sender": "0xef804de1d396d7572b1443a59dfd9e1eeeebd484",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x0460b38ba28a1f7e7443cf9623ba540cab11d7e48a243e546742aa47cbfc8f9c",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "active": 0,
+        "facts": [
+          "The linked image opens the grant application form."
+        ],
+        "mode": "functional",
+        "revisions": [
+          {
+            "alternative": "Open the grant application form",
+            "context": "Grant applications are open.",
+            "state": "PROPOSED"
+          }
+        ]
+      },
+      "verified": true
+    },
+    "assess-1": {
+      "method": "assess",
+      "args": [
+        "application-link",
+        1
+      ],
+      "sender": "0xef804de1d396d7572b1443a59dfd9e1eeeebd484",
+      "feeDeposit": "100000000000010352",
+      "hash": "0xbb57ebd4c1788397488456b47daab38b44fd415413d1a6ebfc8c3c4b06c9193b",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "active": 0,
+        "facts": [
+          "The linked image opens the grant application form."
+        ],
+        "mode": "functional",
+        "revisions": [
+          {
+            "alternative": "Open the grant application form",
+            "context": "Grant applications are open.",
+            "review": {
+              "missing": [],
+              "purpose": true
+            },
+            "state": "CLEARED"
+          }
+        ]
+      },
+      "verified": true
+    },
+    "wrong-publisher": {
+      "method": "publish",
+      "args": [
+        "application-link",
+        1
+      ],
+      "sender": "0xef804de1d396d7572b1443a59dfd9e1eeeebd484",
+      "feeDeposit": "100000000000010352",
+      "expectedError": "PUBLISHER_REQUIRED",
+      "hash": "0x3f3609c6e43001a6cda86b99d0293c436a52efe9cb9f72dc8ac2a0a7d8e7fc35",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "ERROR",
+      "error": "{\"raw\":\"AVBVQkxJU0hFUl9SRVFVSVJFRA==\",\"status\":\"rollback\",\"payload\":\"PUBLISHER_REQUIRED\"}",
+      "readback": {
+        "active": 0,
+        "facts": [
+          "The linked image opens the grant application form."
+        ],
+        "mode": "functional",
+        "revisions": [
+          {
+            "alternative": "Open the grant application form",
+            "context": "Grant applications are open.",
+            "review": {
+              "missing": [],
+              "purpose": true
+            },
+            "state": "CLEARED"
+          }
+        ]
+      },
+      "verified": true
+    },
+    "publish": {
+      "method": "publish",
+      "args": [
+        "application-link",
+        1
+      ],
+      "sender": "0xe614727336bf092e21bca7706e29327b9d7444ac",
+      "feeDeposit": "100000000000010352",
+      "hash": "0xf6579eab2b9e7d07356b56c140a87a01f27e296802b63a229c17da9f842ab0ee",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "active": 1,
+        "facts": [
+          "The linked image opens the grant application form."
+        ],
+        "mode": "functional",
+        "revisions": [
+          {
+            "alternative": "Open the grant application form",
+            "context": "Grant applications are open.",
+            "review": {
+              "missing": [],
+              "purpose": true
+            },
+            "state": "PUBLISHED"
+          }
+        ]
+      },
+      "verified": true
+    },
+    "repeat-publish": {
+      "method": "publish",
+      "args": [
+        "application-link",
+        1
+      ],
+      "sender": "0xe614727336bf092e21bca7706e29327b9d7444ac",
+      "feeDeposit": "100000000000010352",
+      "expectedError": "REVISION_NOT_CLEARED",
+      "hash": "0x885c2663cd09b2b36600e31f59d1f864112c4e7dbbbd76da9f4c7b7d2a5b3f5d",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "ERROR",
+      "error": "{\"raw\":\"AVJFVklTSU9OX05PVF9DTEVBUkVE\",\"status\":\"rollback\",\"payload\":\"REVISION_NOT_CLEARED\"}",
+      "readback": {
+        "active": 1,
+        "facts": [
+          "The linked image opens the grant application form."
+        ],
+        "mode": "functional",
+        "revisions": [
+          {
+            "alternative": "Open the grant application form",
+            "context": "Grant applications are open.",
+            "review": {
+              "missing": [],
+              "purpose": true
+            },
+            "state": "PUBLISHED"
+          }
+        ]
+      },
+      "verified": true
+    },
+    "propose-2": {
+      "method": "propose",
+      "args": [
+        "application-link",
+        "Grant applications are open.",
+        "Blue circular icon"
+      ],
+      "sender": "0xef804de1d396d7572b1443a59dfd9e1eeeebd484",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x42dc3166777e4a19a5b53610a781f2f8217ef355df3ff5a132def231797d96b0",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "active": 1,
+        "facts": [
+          "The linked image opens the grant application form."
+        ],
+        "mode": "functional",
+        "revisions": [
+          {
+            "alternative": "Open the grant application form",
+            "context": "Grant applications are open.",
+            "review": {
+              "missing": [],
+              "purpose": true
+            },
+            "state": "PUBLISHED"
+          },
+          {
+            "alternative": "Blue circular icon",
+            "context": "Grant applications are open.",
+            "state": "PROPOSED"
+          }
+        ]
+      },
+      "verified": true
+    },
+    "assess-2": {
+      "method": "assess",
+      "args": [
+        "application-link",
+        2
+      ],
+      "sender": "0xef804de1d396d7572b1443a59dfd9e1eeeebd484",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x20f67bc4b642984e453b420359204e70dd12b43e83adee3096d2868ce572010c",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "active": 1,
+        "facts": [
+          "The linked image opens the grant application form."
+        ],
+        "mode": "functional",
+        "revisions": [
+          {
+            "alternative": "Open the grant application form",
+            "context": "Grant applications are open.",
+            "review": {
+              "missing": [],
+              "purpose": true
+            },
+            "state": "PUBLISHED"
+          },
+          {
+            "alternative": "Blue circular icon",
+            "context": "Grant applications are open.",
+            "review": {
+              "missing": [
+                0
+              ],
+              "purpose": false
+            },
+            "state": "BLOCKED"
+          }
+        ]
+      },
+      "verified": true
+    },
+    "blocked-publish": {
+      "method": "publish",
+      "args": [
+        "application-link",
+        2
+      ],
+      "sender": "0xe614727336bf092e21bca7706e29327b9d7444ac",
+      "feeDeposit": "100000000000010352",
+      "expectedError": "REVISION_NOT_CLEARED",
+      "hash": "0x884a9291c1de5af9cf890759fbc6b0afde23054a8a791d6c69b25ec6a97a2de7",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "ERROR",
+      "error": "{\"raw\":\"AVJFVklTSU9OX05PVF9DTEVBUkVE\",\"status\":\"rollback\",\"payload\":\"REVISION_NOT_CLEARED\"}",
+      "readback": {
+        "active": 1,
+        "facts": [
+          "The linked image opens the grant application form."
+        ],
+        "mode": "functional",
+        "revisions": [
+          {
+            "alternative": "Open the grant application form",
+            "context": "Grant applications are open.",
+            "review": {
+              "missing": [],
+              "purpose": true
+            },
+            "state": "PUBLISHED"
+          },
+          {
+            "alternative": "Blue circular icon",
+            "context": "Grant applications are open.",
+            "review": {
+              "missing": [
+                0
+              ],
+              "purpose": false
+            },
+            "state": "BLOCKED"
+          }
+        ]
+      },
+      "verified": true
+    }
+  },
+  "faucet": {
+    "0xef804de1d396d7572b1443a59dfd9e1eeeebd484": "0xf7e46217aade96b90777bf97a3f3901412e2bde3a6b5e021f3830acfe01eabd9",
+    "0xe614727336bf092e21bca7706e29327b9d7444ac": "0x7e870e33de693e9a0f8b743be4d528ad53e29865deaef3e4f07cea7fd6ecd9d6"
+  },
+  "address": "0xEdC74Fb2DB3e7f101A9ca3498816BEAbdDF9ec02",
+  "finalReadbacks": [
+    {
+      "method": "get_slot",
+      "args": [
+        "application-link"
+      ],
+      "snapshot": {
+        "active": 1,
+        "facts": [
+          "The linked image opens the grant application form."
+        ],
+        "mode": "functional",
+        "revisions": [
+          {
+            "alternative": "Open the grant application form",
+            "context": "Grant applications are open.",
+            "review": {
+              "missing": [],
+              "purpose": true
+            },
+            "state": "PUBLISHED"
+          },
+          {
+            "alternative": "Blue circular icon",
+            "context": "Grant applications are open.",
+            "review": {
+              "missing": [
+                0
+              ],
+              "purpose": false
+            },
+            "state": "BLOCKED"
+          }
+        ]
+      }
+    }
+  ]
+}
