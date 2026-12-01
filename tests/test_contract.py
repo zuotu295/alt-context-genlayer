@@ -143,7 +143,7 @@ class AltContextTest(unittest.TestCase):
 
     def test_duplicate_missing_indices_are_normalized(self):
         c = self.contract
-        c.define("slot", "informative", '["One essential fact"]')
+        c.define("slot", "informative", '["One essential fact", "A second essential fact"]')
         c.propose("slot", "Context supplied by the editor.", "")
         self.mock(
             {"purpose": True, "missing": [0, 0]},
